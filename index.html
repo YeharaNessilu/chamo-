@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>ආදරෙයි සුදු මැණික  </title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+            height: 100vh;
+            font-family: 'Segoe UI', cursive, sans-serif;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 3rem 4rem;
+            border-radius: 25px;
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+            text-align: center;
+            animation: popIn 1s ease-out;
+            z-index: 10;
+            position: relative;
+        }
+
+        .card h1 {
+            font-size: 2.8rem;
+            color: #e91e63;
+            margin-bottom: 1rem;
+            animation: bounce 2s infinite;
+        }
+
+        .card p {
+            font-size: 1.3rem;
+            color: #444;
+            margin-top: 1rem;
+        }
+
+        .love {
+            font-size: 3rem;
+            display: block;
+            animation: heartbeat 1.5s infinite;
+            margin-top: 1rem;
+        }
+
+        .heart {
+            position: absolute;
+            font-size: 2rem;
+            animation: floatHeart 6s linear infinite;
+            color: #e91e63;
+            opacity: 0.7;
+        }
+
+        @keyframes popIn {
+            0% { transform: scale(0.6); opacity: 0; }
+            100% { transform: scale(1); opacity: 1; }
+        }
+
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+
+        @keyframes heartbeat {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.2); }
+        }
+
+        @keyframes floatHeart {
+            0% {
+                bottom: -50px;
+                opacity: 0;
+                transform: translateX(0) scale(1);
+            }
+            50% {
+                opacity: 1;
+                transform: translateX(10px) scale(1.2);
+            }
+            100% {
+                bottom: 110%;
+                opacity: 0;
+                transform: translateX(-10px) scale(1);
+            }
+        }
+    </style>
+</head>
+<body>
+
+<!-- Floating Hearts -->
+<script>
+    for (let i = 0; i < 40; i++) {
+        const heart = document.createElement("div");
+        heart.className = "heart";
+        heart.innerHTML = "❤️";
+        heart.style.left = Math.random() * 100 + "vw";
+        heart.style.fontSize = (Math.random() * 20 + 10) + "px";
+        heart.style.animationDuration = (Math.random() * 4 + 3) + "s";
+        document.body.appendChild(heart);
+    }
+</script>
+
+<!-- Card -->
+<div class="card">
+    <h1>ආදරෙයි සුදු මැණික! 💕</h1>
+    <span class="love">I ❤️ You</span>
+    <p>කොච්චර රන්ඩු කලත් වෙනස්කම් කරත් ඔයා තමයි මගේ පන ආදරෙයි හැමදාම ! 🎉</p>
+</div>
+
+</body>
+</html>
